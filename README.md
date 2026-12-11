@@ -1,65 +1,23 @@
-
 # 👋 Hi, I'm Sanket Bodakhe
+### 🚀 Python Developer | Aspiring Data Analyst | AI/ML Enthusiast 🇮🇳
+- 🔭 Working on: AI Resume Analyzer & ML Projects
+- 🌱 Learning: Python, SQL, Power BI, AI & Machine Learning
+- 👯 Looking to collaborate on: Python & AI/ML Projects
+- 💬 Ask me about: Python, SQL, Pandas, NumPy, Flask & Power BI
+- 📫 Email: Your Email Address
 
-### 🚀 Aspiring Data Analyst \| Python Developer \| AI & Machine Learning Enthusiast from India 🇮🇳
+### 🛠️ Skills
+Python | Java | SQL | MySQL | MongoDB | Pandas | NumPy
+Scikit-learn | Power BI | Tableau | Flask | Django | HTML | CSS
 
-I am a Computer Science & Engineering student (2026) interested in
-building practical software solutions and using data to solve real-world
-problems.
+### 🚀 Projects
+- 🤖 AI Resume Analyzer
+- 🧠 Deepfake Detection System
+- 📊 Amazon Sales Analysis Dashboard
+- 💳 Online Payment Fraud Detection
+- 🔐 Secure Medical Data Sharing
 
-📧 **Email:** sanketbodakhe68@gmail.com
-
-------------------------------------------------------------------------
-
-### 🔭 What I'm Working On
-
--   🤖 AI Resume Analyzer
--   📊 Data Analytics and Machine Learning projects
--   💻 Python-based applications
-
-### 🌱 Currently Learning
-
--   Advanced Python
--   SQL and Database Management
--   Power BI and Data Visualization
--   Machine Learning, Deep Learning, and Generative AI
-
-### 👯 Looking to Collaborate On
-
--   Python development projects
--   Data Analytics and Data Science projects
--   AI and Machine Learning applications
-
-### 💬 Ask Me About
-
-Python · SQL · MySQL · Pandas · NumPy · Scikit-learn · Power BI · Flask
-· Django
-
-------------------------------------------------------------------------
-
-### 🛠️ Technical Skills
-
-**Programming:** Python, Java, JavaScript\
-**Web Development:** HTML, CSS, Flask, Django\
-**Databases:** MySQL, MongoDB, SQLite\
-**Data & Machine Learning:** Pandas, NumPy, Scikit-learn, Machine
-Learning\
-**Data Visualization:** Power BI, Tableau
-
-------------------------------------------------------------------------
-
-### 🚀 Featured Projects
-
--   **AI Resume Analyzer** --- A tool to analyze resumes using
-    AI-related techniques.
--   **Deepfake Detection System** --- A Django application focused on
-    detecting manipulated media.
--   **Amazon Sales Analysis Dashboard** --- A Power BI project for
-    exploring sales data.
--   **Online Payment Fraud Detection** --- A machine learning project
-    focused on identifying potentially fraudulent transactions.
--   **Cloudlet-Based Medical Data Sharing Using NTRU Cryptosystem** ---
-    Final-year project focused on secure medical data sharing.
+⚡ Fun Fact: I love learning new technologies and building projects!
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sanket_bodakhe_9373) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sanketbodakhe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanketbodakhe68@gmail.com) 
 
