@@ -4,7 +4,7 @@
 - 🌱 Learning: Python, SQL, Power BI, AI & Machine Learning
 - 👯 Looking to collaborate on: Python & AI/ML Projects
 - 💬 Ask me about: Python, SQL, Pandas, NumPy, Flask & Power BI
-- 📫 Email: Your Email Address
+- 📫 Email: sanketbodakhe68@gmail.com
 
 ### 🛠️ Skills
 Python | Java | SQL | MySQL | MongoDB | Pandas | NumPy
