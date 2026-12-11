@@ -7,7 +7,7 @@ I am a Computer Science & Engineering student (2026) interested in
 building practical software solutions and using data to solve real-world
 problems.
 
-📧 **Email:** Add your email address here
+📧 **Email:** sanketbodakhe68@gmail.com
 
 ------------------------------------------------------------------------
 
